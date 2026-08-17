@@ -1,0 +1,27 @@
+# Secrets and local environment files
+.env
+.env.*
+!.env.example
+
+# Dependencies and build output
+node_modules/
+dist/
+build/
+.cache/
+coverage/
+
+# Local logs and temporary files
+*.log
+tmp/
+temp/
+
+# Generated/local AI asset material
+staging/
+exports/
+*.blend1
+
+# Editor and operating-system noise
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
